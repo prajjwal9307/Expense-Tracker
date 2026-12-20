@@ -182,8 +182,4 @@ The tests cover validation, error handling, invalid IDs and database-unavailable
 - Helmet and CORS are configured.
 
 
-## Author
 
-**Ajay Gangode**
-
-GitHub: [Ajay-gangode](https://github.com/Ajay-gangode)
